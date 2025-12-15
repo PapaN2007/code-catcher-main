@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Code Catcher",
+  "description": "A Chrome extension for Gmail OAuth login and email tracking.",
+  "version": "1.0.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnnsOsuHy0kMT+g0EP5KXXNNpByEQILENiHRrgDad2mAri515ptbQ/zxFPaduKq+3JCgVM8aP6f3sRxdwHLaUS6k5n57ZcG0dfMNPBCay3c136PnNDQz+rTz1Osa8QgHB8ikheF5xl0CoKLaXW6UdXz+yfmvGNemm912WRtr5/6SvJthkZmpclkFkfRS/GNjRB2ueqIjOS4vd2bguoAvii3zdMSrujF9x0fw7Kfbb3Bo4O/YVp7cMdV8kpVtKEsjbeeZPdLqVPgXETaYYeJowlTrebnGy1j0bc198dBq7oQxuFHXHw8BgiFa19JDO3QNK/SUqdZqk2oQtLqVE6IFtIwIDAQAB",
+  "icons": {
+    "32": "code-catcher-logo.png"
+  },
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": ["storage", "scripting", "activeTab", "tabs", "identity"],
+  "oauth2": {
+    "client_id": "1043842783252-83i01rub0hj1cdgtk6m78rfgn2m377lh.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/userinfo.email",
+      "https://www.googleapis.com/auth/gmail.readonly",
+      "openid"
+    ]
+  },
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
